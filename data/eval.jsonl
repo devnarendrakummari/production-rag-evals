@@ -1,0 +1,10 @@
+{"question": "Within how many days can I return an unused item?", "relevant_doc_ids": ["returns-policy"], "expected_keywords": ["30 days"]}
+{"question": "How long do refunds take after the returned item is inspected?", "relevant_doc_ids": ["returns-policy"], "expected_keywords": ["five to seven business days"]}
+{"question": "How many days does standard delivery take for metro cities?", "relevant_doc_ids": ["shipping-policy"], "expected_keywords": ["three to five business days"]}
+{"question": "Above what order value is standard shipping free?", "relevant_doc_ids": ["shipping-policy"], "expected_keywords": ["999"]}
+{"question": "What does the one-year warranty cover?", "relevant_doc_ids": ["warranty-policy"], "expected_keywords": ["manufacturing defects"]}
+{"question": "How do I raise a warranty claim and what do I need to provide?", "relevant_doc_ids": ["warranty-policy"], "expected_keywords": ["order ID"]}
+{"question": "What are the customer support hours?", "relevant_doc_ids": ["support-hours"], "expected_keywords": ["9 AM to 9 PM"]}
+{"question": "How quickly do email queries get a first response?", "relevant_doc_ids": ["support-hours"], "expected_keywords": ["24 hours"]}
+{"question": "How long after account deletion is personal data removed?", "relevant_doc_ids": ["account-policy"], "expected_keywords": ["30 days"]}
+{"question": "What are the password requirements?", "relevant_doc_ids": ["account-policy"], "expected_keywords": ["eight characters"]}

@@ -1,0 +1,4 @@
+# Production swap-ins (not required for the demo):
+# ragas            # real RAGAS evaluation with an LLM judge
+# faiss-cpu        # vector index at scale
+# sentence-transformers  # real embedding model
